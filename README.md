@@ -1,3 +1,5 @@
+[![Forward Deployed Engineering — Practice & Delivery Model](assets/fde-masterclass-banner.png)](https://github.com/sanjoykumarmalik/forward-deployed-engineering)
+
 <div align="center">
 
 # Forward Deployed Engineering
