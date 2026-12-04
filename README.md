@@ -33,7 +33,7 @@ This **21-Day Accelerated Executive Masterclass** is designed to help practice a
 ## Who Should Attend?
 
 | Target audience | Leadership objective |
-|---|---|
+|:---|:---|
 | Head of Practice / AI Practice Head | Establish, differentiate and scale a sustainable FDE practice |
 | Head of Delivery / Delivery Director | Build predictable, commercially viable, value-driven delivery capabilities |
 | CTO / Head of Technology | Align enterprise technology strategy with FDE execution |
@@ -45,7 +45,7 @@ This **21-Day Accelerated Executive Masterclass** is designed to help practice a
 ## The Executive Learning Journey
 
 | Phase | Days | Leadership capability |
-|---|---|---|
+|:---|:---|:---|
 | 01 — Practice Foundations & Operating Model | 1–3 | Establish the FDE strategy, capability architecture and global delivery model |
 | 02 — Customer-to-Production Delivery & Assurance | 4–7 | Convert customer opportunities into secure, reliable production outcomes |
 | 03 — Commercial Excellence & Practice Industrialization | 8–12 | Build profitable engagements, talent systems, reusable IP and portfolio controls |
@@ -55,12 +55,16 @@ This **21-Day Accelerated Executive Masterclass** is designed to help practice a
 
 ## 21-Day Masterclass Curriculum
 
-Select any day to access its learning material. The current lessons are not hosted yet.
+The masterclass follows a progressive publication model. Learning materials will be released day by day as part of the 21-day accelerated learning journey.
+
+Each module will become accessible through this curriculum as soon as it is officially published.
+
+Star and watch the repository to stay informed about new module releases.
 
 ### Phase 01 — Practice Foundations & Operating Model
 
 | Day | Topic | Learning material |
-|---|---|---|
+|:---|:---|:---|
 | 01 | Executive mastery checkpoint & FDE delivery mental model | [Start Day 1](https://sanjoykumarmalik.com/) |
 | 02 | FDE practice strategy, positioning & capability architecture | [Start Day 2](https://sanjoykumarmalik.com/) |
 | 03 | FDE Operating Model, Organizational Design & Global Delivery Architecture | [Start Day 3](https://sanjoykumarmalik.com/) |
@@ -68,7 +72,7 @@ Select any day to access its learning material. The current lessons are not host
 ### Phase 02 — Customer-to-Production Delivery & Assurance
 
 | Day | Topic | Learning material |
-|---|---|---|
+|:---|:---|:---|
 | 04 | FDE Customer Engagement Lifecycle, Value Discovery & Opportunity-to-Production Delivery Architecture | [Start Day 4](https://sanjoykumarmalik.com/) |
 | 05 | FDE Engineering Methodology, AI-Native SDLC & Rapid Production Engineering Architecture | [Start Day 5](https://sanjoykumarmalik.com/) |
 | 06 | FDE Production Operations, Reliability Engineering & Enterprise XOps Architecture | [Start Day 6](https://sanjoykumarmalik.com/) |
@@ -77,7 +81,7 @@ Select any day to access its learning material. The current lessons are not host
 ### Phase 03 — Commercial Excellence & Practice Industrialization
 
 | Day | Topic | Learning material |
-|---|---|---|
+|:---|:---|:---|
 | 08 | FDE Commercial Architecture, Engagement Economics, Pricing Models, Profitability & Business Value Realization | [Start Day 8](https://sanjoykumarmalik.com/) |
 | 09 | FDE Talent Architecture, Competency Framework, Workforce Transformation & Practice Capability Development | [Start Day 9](https://sanjoykumarmalik.com/) |
 | 10 | FDE Practice Industrialization, Reusable IP, Accelerators, Platform Engineering & Enterprise Scaling Architecture | [Start Day 10](https://sanjoykumarmalik.com/) |
@@ -87,7 +91,7 @@ Select any day to access its learning material. The current lessons are not host
 ### Phase 04 — Strategic Consulting, Pursuits & Transformation
 
 | Day | Topic | Learning material |
-|---|---|---|
+|:---|:---|:---|
 | 13 | FDE Strategic Consulting, Enterprise Opportunity Assessment, AI Transformation Advisory & Executive Solutioning | [Start Day 13](https://sanjoykumarmalik.com/) |
 | 14 | FDE Large-Deal Leadership, Strategic Pursuits, Commercial Solutioning, Negotiation & Enterprise Account Transformation | [Start Day 14](https://sanjoykumarmalik.com/) |
 | 15 | FDE Enterprise Practice Scaling, Global Expansion, Ecosystem Orchestration & Institutional Capability Architecture | [Start Day 15](https://sanjoykumarmalik.com/) |
@@ -97,7 +101,7 @@ Select any day to access its learning material. The current lessons are not host
 ### Phase 05 — Institutional Scaling, Recovery & Transformation Leadership
 
 | Day | Topic | Learning material |
-|---|---|---|
+|:---|:---|:---|
 | 18 | FDE Global Practice Scaling, Capability Industrialization, Reusable IP, Centers of Excellence & Delivery Excellence | [Start Day 18](https://sanjoykumarmalik.com/) |
 | 19 | FDE Delivery Excellence, Troubled Engagement Recovery, Crisis Leadership & Continuous Improvement | [Start Day 19](https://sanjoykumarmalik.com/) |
 | 20 | FDE Enterprise Transformation, Practice Establishment, Strategic Roadmap & Organizational Change Leadership | [Start Day 20](https://sanjoykumarmalik.com/) |
@@ -105,7 +109,7 @@ Select any day to access its learning material. The current lessons are not host
 ### Phase 06 — Executive Leadership Capstone
 
 | Day | Topic | Learning material |
-|---|---|---|
+|:---|:---|:---|
 | 21 | FDE Enterprise Leadership Capstone, Integrated Practice Architecture, Boardroom Simulation & Mastery Assessment | [Start Day 21](https://sanjoykumarmalik.com/) |
 
 ## What You Will Be Equipped to Do
@@ -123,7 +127,7 @@ Select any day to access its learning material. The current lessons are not host
 ## Learning Methodology
 
 | Learning asset | Practical purpose |
-|---|---|
+|:---|:---|
 | Mental models | Develop executive judgment and structured decision-making |
 | Knowledge mind maps | Understand dependencies across practice and delivery capabilities |
 | Reference architectures | Design enterprise engineering, operating and delivery systems |
