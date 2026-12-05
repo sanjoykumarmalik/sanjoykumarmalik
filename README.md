@@ -67,52 +67,52 @@ Star and watch the repository to stay informed about new module releases.
 
 | Day | Topic | Learning material |
 |:---|:---|:---|
-| 01 | Executive mastery checkpoint & FDE delivery mental model | [Start Day 1 - Coming soon](#) |
-| 02 | FDE practice strategy, positioning & capability architecture | [Start Day 2 - Coming soon]() |
-| 03 | FDE Operating Model, Organizational Design & Global Delivery Architecture | [Start Day 3 - Coming soon]() |
+| 01 | Executive mastery checkpoint & FDE delivery mental model | [![Start Day 01](https://img.shields.io/badge/Start_Day_01-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-01) |
+| 02 | FDE practice strategy, positioning & capability architecture | Coming soon |
+| 03 | FDE Operating Model, Organizational Design & Global Delivery Architecture | Coming soon |
 
 ### Phase 02 — Customer-to-Production Delivery & Assurance
 
 | Day | Topic | Learning material |
 |:---|:---|:---|
-| 04 | FDE Customer Engagement Lifecycle, Value Discovery & Opportunity-to-Production Delivery Architecture | [Start Day 4 - Coming soon]() |
-| 05 | FDE Engineering Methodology, AI-Native SDLC & Rapid Production Engineering Architecture | [Start Day 5 - Coming soon]() |
-| 06 | FDE Production Operations, Reliability Engineering & Enterprise XOps Architecture | [Start Day 6 - Coming soon]() |
-| 07 | FDE Governance, Risk Management, Security, Responsible AI & Enterprise Assurance Architecture | [Start Day 7 - Coming soon]() |
+| 04 | FDE Customer Engagement Lifecycle, Value Discovery & Opportunity-to-Production Delivery Architecture | Coming soon |
+| 05 | FDE Engineering Methodology, AI-Native SDLC & Rapid Production Engineering Architecture | Coming soon |
+| 06 | FDE Production Operations, Reliability Engineering & Enterprise XOps Architecture | Coming soon |
+| 07 | FDE Governance, Risk Management, Security, Responsible AI & Enterprise Assurance Architecture | Coming soon |
 
 ### Phase 03 — Commercial Excellence & Practice Industrialization
 
 | Day | Topic | Learning material |
 |:---|:---|:---|
-| 08 | FDE Commercial Architecture, Engagement Economics, Pricing Models, Profitability & Business Value Realization | [Start Day 8 - Coming soon]() |
-| 09 | FDE Talent Architecture, Competency Framework, Workforce Transformation & Practice Capability Development | [Start Day 9 - Coming soon]() |
-| 10 | FDE Practice Industrialization, Reusable IP, Accelerators, Platform Engineering & Enterprise Scaling Architecture | [Start Day 10 - Coming soon]() |
-| 11 | FDE Portfolio Management, Enterprise Delivery Excellence, Strategic Account Expansion & Executive Control Tower | [Start Day 11 - Coming soon]() |
-| 12 | FDE Enterprise Transformation Strategy, Global Practice Scaling, Competitive Differentiation & Executive Leadership | [Start Day 12 - Coming soon]() |
+| 08 | FDE Commercial Architecture, Engagement Economics, Pricing Models, Profitability & Business Value Realization | Coming soon |
+| 09 | FDE Talent Architecture, Competency Framework, Workforce Transformation & Practice Capability Development | Coming soon |
+| 10 | FDE Practice Industrialization, Reusable IP, Accelerators, Platform Engineering & Enterprise Scaling Architecture | Coming soon |
+| 11 | FDE Portfolio Management, Enterprise Delivery Excellence, Strategic Account Expansion & Executive Control Tower | Coming soon |
+| 12 | FDE Enterprise Transformation Strategy, Global Practice Scaling, Competitive Differentiation & Executive Leadership | Coming soon |
 
 ### Phase 04 — Strategic Consulting, Pursuits & Transformation
 
 | Day | Topic | Learning material |
 |:---|:---|:---|
-| 13 | FDE Strategic Consulting, Enterprise Opportunity Assessment, AI Transformation Advisory & Executive Solutioning | [Start Day 13 - Coming soon](https://sanjoykumarmalik.com/) |
-| 14 | FDE Large-Deal Leadership, Strategic Pursuits, Commercial Solutioning, Negotiation & Enterprise Account Transformation | [Start Day 14 - Coming soon](https://sanjoykumarmalik.com/) |
-| 15 | FDE Enterprise Practice Scaling, Global Expansion, Ecosystem Orchestration & Institutional Capability Architecture | [Start Day 15 - Coming soon](https://sanjoykumarmalik.com/) |
-| 16 | FDE AI-Native Enterprise Transformation, Organizational Change Management, Customer Adoption & Sustainable Business Value Realization | [Start Day 16 - Coming soon](https://sanjoykumarmalik.com/) |
-| 17 | FDE Executive Leadership, Strategic Account Governance, CXO Advisory & Enterprise Transformation Partnership | [Start Day 17 - Coming soon](https://sanjoykumarmalik.com/) |
+| 13 | FDE Strategic Consulting, Enterprise Opportunity Assessment, AI Transformation Advisory & Executive Solutioning | Coming soon |
+| 14 | FDE Large-Deal Leadership, Strategic Pursuits, Commercial Solutioning, Negotiation & Enterprise Account Transformation | Coming soon |
+| 15 | FDE Enterprise Practice Scaling, Global Expansion, Ecosystem Orchestration & Institutional Capability Architecture | Coming soon |
+| 16 | FDE AI-Native Enterprise Transformation, Organizational Change Management, Customer Adoption & Sustainable Business Value Realization | Coming soon |
+| 17 | FDE Executive Leadership, Strategic Account Governance, CXO Advisory & Enterprise Transformation Partnership | Coming soon|
 
 ### Phase 05 — Institutional Scaling, Recovery & Transformation Leadership
 
 | Day | Topic | Learning material |
 |:---|:---|:---|
-| 18 | FDE Global Practice Scaling, Capability Industrialization, Reusable IP, Centers of Excellence & Delivery Excellence | [Start Day 18 - Coming soon](https://sanjoykumarmalik.com/) |
-| 19 | FDE Delivery Excellence, Troubled Engagement Recovery, Crisis Leadership & Continuous Improvement | [Start Day 19 - Coming soon](https://sanjoykumarmalik.com/) |
-| 20 | FDE Enterprise Transformation, Practice Establishment, Strategic Roadmap & Organizational Change Leadership | [Start Day 20 - Coming soon](https://sanjoykumarmalik.com/) |
+| 18 | FDE Global Practice Scaling, Capability Industrialization, Reusable IP, Centers of Excellence & Delivery Excellence | Coming soon |
+| 19 | FDE Delivery Excellence, Troubled Engagement Recovery, Crisis Leadership & Continuous Improvement | Coming soon |
+| 20 | FDE Enterprise Transformation, Practice Establishment, Strategic Roadmap & Organizational Change Leadership | Coming soon |
 
 ### Phase 06 — Executive Leadership Capstone
 
 | Day | Topic | Learning material |
 |:---|:---|:---|
-| 21 | FDE Enterprise Leadership Capstone, Integrated Practice Architecture, Boardroom Simulation & Mastery Assessment | [Start Day 21 - Coming soon](https://sanjoykumarmalik.com/) |
+| 21 | FDE Enterprise Leadership Capstone, Integrated Practice Architecture, Boardroom Simulation & Mastery Assessment | Coming soon |
 
 ## What You Will Be Equipped to Do
 
@@ -140,13 +140,22 @@ Star and watch the repository to stay informed about new module releases.
 | Practical assignments | Convert learning into actionable leadership deliverables |
 | Mastery assessments and boardroom simulation | Test integrated executive decision-making |
 
+
 ## How to Use This Masterclass
 
-1. Begin with [Day 1 — Executive mastery checkpoint - Coming soon](https://sanjoykumarmalik.com/) to establish your leadership baseline.
-2. Work through the curriculum sequentially, or prioritize a phase relevant to your immediate leadership challenge.
-3. Apply the mental models, frameworks and scenario-based exercises to your own practice or a representative enterprise engagement.
-4. Build a portfolio of leadership artifacts, including a practice strategy, operating model, delivery architecture, commercial model, governance framework and scaling roadmap.
-5. Complete [Day 21 — Executive Leadership Capstone - Coming soon](https://sanjoykumarmalik.com/) to assess your integrated leadership readiness.
+1. **Establish your leadership baseline:** Begin with [Day 01 — Executive Mastery Checkpoint & FDE Delivery Mental Model](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-01) to establish your foundational understanding and assess your executive readiness.
+
+2. **Follow a structured learning journey:** Work through the [21-Day Masterclass Curriculum](https://github.com/sanjoykumarmalik/forward-deployed-engineering#21-day-masterclass-curriculum) sequentially, or prioritize a learning phase relevant to your immediate leadership challenges.
+
+3. **Apply knowledge to enterprise scenarios:** Apply the mental models, frameworks, reference architectures and scenario-based exercises to your own practice or a representative enterprise engagement.
+
+4. **Build your executive leadership portfolio:** Progressively develop actionable leadership artifacts, including a practice strategy, operating model, delivery architecture, commercial model, governance framework and enterprise scaling roadmap.
+
+5. **Engage with the professional community:** Share perspectives, discuss enterprise challenges and exchange practical insights through [GitHub Discussions](https://github.com/sanjoykumarmalik/forward-deployed-engineering/discussions).
+
+6. **Assess your integrated leadership mastery:** Complete Day 21 — Executive Leadership Capstone, Integrated Practice Architecture, Boardroom Simulation & Mastery Assessment *(Coming Soon)* to evaluate your integrated leadership capabilities.
+
+> **Learning Philosophy:** Do not simply consume the learning materials. Apply the knowledge, challenge assumptions, evaluate architectural and strategic trade-offs, and translate insights into actionable enterprise leadership capabilities.
 
 ## Start Your Learning Journey
 
@@ -154,8 +163,13 @@ Star and watch the repository to stay informed about new module releases.
 
 **Practice Strategy · Operating Model · Production Engineering · Commercial Excellence · Executive Leadership**
 
-[![Start Day 1](https://img.shields.io/badge/Start_Day_1-2b5cff?style=for-the-badge)](https://sanjoykumarmalik.com/)
-[![Explore Repository](https://img.shields.io/badge/Explore_Repository-0d1530?style=for-the-badge&logo=github&logoColor=white)](https://sanjoykumarmalik.com/)
+**The Masterclass Is Now Live — Start Your Executive Learning Journey**
+
+[![Start Day 01](https://img.shields.io/badge/Start_Day_01-2b5cff?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-01)
+[![Explore Curriculum](https://img.shields.io/badge/Explore_Curriculum-0d1530?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sanjoykumarmalik/forward-deployed-engineering#21-day-masterclass-curriculum)
+[![Join the Discussion](https://img.shields.io/badge/Join_the_Discussion-0f1a33?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/discussions)
+
+*100% Free Access · Progressive Publication · Community-Driven Learning*
 
 </div>
 
