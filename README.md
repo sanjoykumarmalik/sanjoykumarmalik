@@ -69,7 +69,7 @@ Star and watch the repository to stay informed about new module releases.
 |:---|:---|:---|
 | 01 | Executive mastery checkpoint & FDE delivery mental model | [![Start Day 01](https://img.shields.io/badge/Start_Day_01-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-01) |
 | 02 | FDE practice strategy, positioning & capability architecture | [![Start Day 02](https://img.shields.io/badge/Start_Day_02-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-02) |
-| 03 | FDE Operating Model, Organizational Design & Global Delivery Architecture | Coming soon |
+| 03 | FDE Operating Model, Organizational Design & Global Delivery Architecture | [![Start Day 03](https://img.shields.io/badge/Start_Day_03-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-03) |
 
 ### Phase 02 — Customer-to-Production Delivery & Assurance
 
