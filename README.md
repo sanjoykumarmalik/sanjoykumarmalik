@@ -78,7 +78,7 @@ Star and watch the repository to stay informed about new module releases.
 | 04 | FDE Customer Engagement Lifecycle, Value Discovery & Opportunity-to-Production Delivery Architecture | [![Start Day 04](https://img.shields.io/badge/Start_Day_04-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-04) |
 | 05 | FDE Engineering Methodology, AI-Native SDLC & Rapid Production Engineering Architecture | [![Start Day 05](https://img.shields.io/badge/Start_Day_05-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-05) |
 | 06 | FDE Production Operations, Reliability Engineering & Enterprise XOps Architecture | [![Start Day 06](https://img.shields.io/badge/Start_Day_06-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-06) |
-| 07 | FDE Governance, Risk Management, Security, Responsible AI & Enterprise Assurance Architecture | Coming soon |
+| 07 | FDE Governance, Risk Management, Security, Responsible AI & Enterprise Assurance Architecture | [![Start Day 07](https://img.shields.io/badge/Start_Day_07-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-07) |
 
 ### Phase 03 — Commercial Excellence & Practice Industrialization
 
