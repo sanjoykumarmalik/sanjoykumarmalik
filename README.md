@@ -84,9 +84,9 @@ Star and watch the repository to stay informed about new module releases.
 
 | Day | Topic | Learning material |
 |:---|:---|:---|
-| 08 | FDE Commercial Architecture, Engagement Economics, Pricing Models, Profitability & Business Value Realization | Coming soon |
-| 09 | FDE Talent Architecture, Competency Framework, Workforce Transformation & Practice Capability Development | Coming soon |
-| 10 | FDE Practice Industrialization, Reusable IP, Accelerators, Platform Engineering & Enterprise Scaling Architecture | Coming soon |
+| 08 | FDE Commercial Architecture, Engagement Economics, Pricing Models, Profitability & Business Value Realization | [![Start Day 08](https://img.shields.io/badge/Start_Day_08-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-08) |
+| 09 | FDE Talent Architecture, Competency Framework, Workforce Transformation & Practice Capability Development | [![Start Day 09](https://img.shields.io/badge/Start_Day_09-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-09) |
+| 10 | FDE Practice Industrialization, Reusable IP, Accelerators, Platform Engineering & Enterprise Scaling Architecture | [![Start Day 10](https://img.shields.io/badge/Start_Day_10-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-10) |
 | 11 | FDE Portfolio Management, Enterprise Delivery Excellence, Strategic Account Expansion & Executive Control Tower | Coming soon |
 | 12 | FDE Enterprise Transformation Strategy, Global Practice Scaling, Competitive Differentiation & Executive Leadership | Coming soon |
 
