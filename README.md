@@ -104,15 +104,16 @@ Star and watch the repository to stay informed about new module releases.
 
 | Day | Topic | Learning material |
 |:---|:---|:---|
-| 18 | FDE Global Practice Scaling, Capability Industrialization, Reusable IP, Centers of Excellence & Delivery Excellence | Coming soon |
-| 19 | FDE Delivery Excellence, Troubled Engagement Recovery, Crisis Leadership & Continuous Improvement | Coming soon |
-| 20 | FDE Enterprise Transformation, Practice Establishment, Strategic Roadmap & Organizational Change Leadership | Coming soon |
+| 18 | FDE Global Practice Scaling, Capability Industrialization, Reusable IP, Centers of Excellence & Delivery Excellence | [![Start Day 18](https://img.shields.io/badge/Start_Day_18-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-18) |
+| 19 | FDE Delivery Excellence, Troubled Engagement Recovery, Crisis Leadership & Continuous Improvement | [![Start Day 19](https://img.shields.io/badge/Start_Day_19-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-19) |
+| 20 | FDE Enterprise Transformation, Practice Establishment, Strategic Roadmap & Organizational Change Leadership | [![Start Day 20](https://img.shields.io/badge/Start_Day_20-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-20) |
 
 ### Phase 06 — Executive Leadership Capstone
 
 | Day | Topic | Learning material |
 |:---|:---|:---|
-| 21 | FDE Enterprise Leadership Capstone, Integrated Practice Architecture, Boardroom Simulation & Mastery Assessment | Coming soon |
+| 21 | FDE Enterprise Leadership Capstone, Integrated Practice Architecture, Boardroom Simulation & Mastery Assessment | [![Start Day 21](https://img.shields.io/badge/Start_Day_21-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-21) |
+
 
 ## What You Will Be Equipped to Do
 
