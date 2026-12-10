@@ -42,19 +42,19 @@ Two complementary resources address Forward Deployed Engineering from the practi
       <strong>The Complete Engineering Guide</strong>
       <p><em>Practitioner perspective</em></p>
       <p>A field engineering handbook for delivering governed AI solutions from customer discovery through production and value realization.</p>
-      <p><strong>28 chapters · 8 lifecycle stages · 7 governance gates · 13 templates</strong></p>
+      <p><strong>28 chapters · 8 lifecycle stages · 7 governance gates</strong></p>
       <a href="https://github.com/sanjoykumarmalik/forward-deployed-engineer-guide"><img src="https://img.shields.io/badge/Explore_the_Guide-2b5cff?style=for-the-badge" alt="Explore the guide" /></a>
       <br />
       <a href="https://github.com/sanjoykumarmalik/forward-deployed-engineer-guide/discussions">Discussions</a> · <a href="https://github.com/sanjoykumarmalik/forward-deployed-engineer-guide/issues">Issues</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/sanjoykumarmalik/forward-deployed-engineering">
-        <img src="https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/main/assets/fde-masterclass-banner.png" alt="Forward Deployed Engineering — Practice &amp; Delivery Model" width="100%" />
+        <img src="https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/main/assets/fde-masterclass-banner-updated.png" alt="Forward Deployed Engineering — Practice &amp; Delivery Model" width="100%" />
       </a>
       <h3>Forward Deployed Engineering</h3>
       <strong>Practice &amp; Delivery Model</strong>
       <p><em>Executive leadership perspective</em></p>
-      <p>An executive learning journey for building, governing and scaling a commercially sustainable FDE practice. It equips technology leaders with strategic frameworks, operating models, delivery architectures and industrialization capabilities to drive execution and measurable enterprise value.</p>
+      <p>A structured executive learning journey for building, governing and scaling a commercially sustainable FDE practice.</p>
       <p><strong>21-day roadmap · 6 learning phases · Executive capstone</strong></p>
       <a href="https://github.com/sanjoykumarmalik/forward-deployed-engineering"><img src="https://img.shields.io/badge/Explore_the_Masterclass-2b5cff?style=for-the-badge" alt="Explore the masterclass" /></a>
       <br />
