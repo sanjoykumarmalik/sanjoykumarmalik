@@ -41,7 +41,7 @@ Two complementary resources address Forward Deployed Engineering from the practi
       <h3>Forward Deployed Engineer</h3>
       <strong>The Complete Engineering Guide</strong>
       <p><em>Practitioner perspective</em></p>
-      <p>A field engineering handbook for delivering governed AI solutions from customer discovery through production and value realization.</p>
+      <p>A handbook for delivering governed AI solutions from discovery through production and value realization.</p>
       <p><strong>28 chapters · 8 lifecycle stages · 7 governance gates</strong></p>
       <a href="https://github.com/sanjoykumarmalik/forward-deployed-engineer-guide"><img src="https://img.shields.io/badge/Explore_the_Guide-2b5cff?style=for-the-badge" alt="Explore the guide" /></a>
       <br />
