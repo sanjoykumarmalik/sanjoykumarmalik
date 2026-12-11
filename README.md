@@ -30,6 +30,27 @@ I create architecture decision frameworks, engineering reference materials and p
 
 ## Open Knowledge Initiatives
 
+### Free Books on AI
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sanjoykumarmalik/ai-finops-on-aws"><img src="https://raw.githubusercontent.com/sanjoykumarmalik/ai-finops-on-aws/main/book/images/cover.jpg" alt="AI FinOps on AWS book cover" width="220" height="370"/></a>
+      <h3><a href="https://github.com/sanjoykumarmalik/ai-finops-on-aws">AI FinOps on AWS</a></h3>
+      <p><strong>A Practical Guide to Measuring, Forecasting, and Optimizing AI Costs</strong></p>
+      <p>When an AWS AI workload grows more expensive, use cost per successful outcome to compare architecture choices and weigh savings against quality and latency.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sanjoykumarmalik/solving-production-ai-challenges"><img src="https://raw.githubusercontent.com/sanjoykumarmalik/solving-production-ai-challenges/main/book/images/cover.jpg" alt="Solving Production AI Challenges book cover" width="220" height="370"/></a>
+      <h3><a href="https://github.com/sanjoykumarmalik/solving-production-ai-challenges">Solving Production AI Challenges</a></h3>
+      <p><strong>A Field Guide for Technology Leaders and Architects</strong></p>
+      <p>When a production AI system falls short, start with the chapter on the challenge you face. Use it to diagnose the problem, compare responses and decide how to verify the fix.</p>
+    </td>
+  </tr>
+</table>
+
+### Forward Deployed Engineering
+
 Two complementary resources address Forward Deployed Engineering from the practitioner and enterprise leadership perspectives. Together, they connect the execution of individual customer engagements with the organizational capabilities needed to deliver at scale.
 
 <table>
@@ -116,7 +137,7 @@ My architecture knowledge initiative centers on aligning enterprise AI investmen
 
 These initiatives are intended to evolve through constructive professional discussion, evidence-driven engineering perspectives and practical lessons from the field.
 
-| Community | Engineering Guide | Practice & Delivery Model |
+| Community | FDE Engineering Guide | FDE Practice & Delivery Model |
 |:---|:---|:---|
 | Discuss and exchange insights | [Discussions](https://github.com/sanjoykumarmalik/forward-deployed-engineer-guide/discussions) | [Discussions](https://github.com/sanjoykumarmalik/forward-deployed-engineering/discussions) |
 | Report gaps and suggest improvements | [Issues](https://github.com/sanjoykumarmalik/forward-deployed-engineer-guide/issues) | [Issues](https://github.com/sanjoykumarmalik/forward-deployed-engineering/issues) |
