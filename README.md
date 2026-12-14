@@ -30,7 +30,7 @@ I create architecture decision frameworks, engineering reference materials and p
 
 ## Open Knowledge Initiatives
 
-### Free Books on AI
+### Free Books on AI & Engineering
 
 <table>
   <tr>
