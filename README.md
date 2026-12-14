@@ -35,6 +35,20 @@ I create architecture decision frameworks, engineering reference materials and p
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/sanjoykumarmalik/systems-thinking-essentials-for-fdes"><img src="https://raw.githubusercontent.com/sanjoykumarmalik/systems-thinking-essentials-for-fdes/main/book/images/cover.png" alt="Systems Thinking Essentials for Forward Deployed Engineers book cover" width="220" height="370"/></a>
+      <h3><a href="https://github.com/sanjoykumarmalik/systems-thinking-essentials-for-fdes">Systems Thinking Essentials for Forward Deployed Engineers</a></h3>
+      <p><strong>A Practical Guide to Solving Problems in Complex Customer Environments</strong></p>
+      <p>When a seemingly simple change creates unexpected consequences, use systems thinking to uncover hidden dependencies, identify leverage points, and make better engineering decisions.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sanjoykumarmalik/enterprise-gen-ai-pattern-catalog-for-fdes"><img src="https://raw.githubusercontent.com/sanjoykumarmalik/enterprise-gen-ai-pattern-catalog-for-fdes/main/book/images/cover.png" alt="Enterprise GenAI Pattern Catalog for Forward Deployed Engineers book cover" width="220" height="370"/></a>
+      <h3><a href="https://github.com/sanjoykumarmalik/enterprise-gen-ai-pattern-catalog-for-fdes">Enterprise GenAI Pattern Catalog for Forward Deployed Engineers</a></h3>
+      <p><strong>A Practical Guide to Designing and Delivering Enterprise GenAI Solutions</strong></p>
+      <p>When translating customer problems into production-ready GenAI solutions, combine business solution, AI engineering, and production enablement patterns to accelerate delivery and manage architectural trade-offs.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/sanjoykumarmalik/ai-finops-on-aws"><img src="https://raw.githubusercontent.com/sanjoykumarmalik/ai-finops-on-aws/main/book/images/cover.jpg" alt="AI FinOps on AWS book cover" width="220" height="370"/></a>
       <h3><a href="https://github.com/sanjoykumarmalik/ai-finops-on-aws">AI FinOps on AWS</a></h3>
       <p><strong>A Practical Guide to Measuring, Forecasting, and Optimizing AI Costs</strong></p>
@@ -45,6 +59,20 @@ I create architecture decision frameworks, engineering reference materials and p
       <h3><a href="https://github.com/sanjoykumarmalik/solving-production-ai-challenges">Solving Production AI Challenges</a></h3>
       <p><strong>A Field Guide for Technology Leaders and Architects</strong></p>
       <p>When a production AI system falls short, start with the chapter on the challenge you face. Use it to diagnose the problem, compare responses and decide how to verify the fix.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sanjoykumarmalik/the-boardroom-ai-handbook"><img src="https://raw.githubusercontent.com/sanjoykumarmalik/the-boardroom-ai-handbook/main/book/images/cover.png" alt="The Boardroom AI Handbook book cover" width="220" height="370"/></a>
+      <h3><a href="https://github.com/sanjoykumarmalik/the-boardroom-ai-handbook">The Boardroom AI Handbook</a></h3>
+      <p><strong>A Practical Guide to AI Strategy, Governance, and Responsible Adoption</strong></p>
+      <p>When AI enters the boardroom, use practical frameworks to challenge investment decisions, assess organizational readiness, establish accountability, and govern AI with confidence.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sanjoykumarmalik/modern-agentic-ai-patterns"><img src="https://raw.githubusercontent.com/sanjoykumarmalik/modern-agentic-ai-patterns/main/book/images/cover.jpg" alt="Modern Agentic AI Patterns book cover" width="220" height="370"/></a>
+      <h3><a href="https://github.com/sanjoykumarmalik/modern-agentic-ai-patterns">Modern Agentic AI Patterns</a></h3>
+      <p><strong>A Practical Catalog of Design Patterns for Building Agentic AI Systems</strong></p>
+      <p>When designing an agentic AI system, explore proven design patterns for reasoning, planning, memory, tool use, multi-agent coordination, and reliable execution in production.</p>
     </td>
   </tr>
 </table>
